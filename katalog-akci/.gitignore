@@ -1,0 +1,14 @@
+/.env
+/.env.*
+!/.env.example
+/vendor/
+/node_modules/
+/.idea/
+/.vscode/
+/.phpunit.cache/
+/.phpunit.result.cache
+/database/*.sqlite*
+/public/storage
+/storage/*.key
+.DS_Store
+Thumbs.db

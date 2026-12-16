@@ -1,0 +1,3 @@
+# Project exclude paths
+/katalog-akci/storage/app/
+/katalog-akci/storage/framework/
